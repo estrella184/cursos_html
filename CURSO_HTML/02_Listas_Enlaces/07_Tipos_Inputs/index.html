@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Más Inputs</title>
+</head>
+
+<body>
+    <form action="#" method="post">
+
+        <div> <!-- Contraseña encriptada -->
+            <label for="password">Constraseña:</label>
+            <input type="password" type="password" name="password">
+        </div>
+
+        <div> <!-- Rango de edad con flechas -->
+            <label for="edad">Edad:</label>
+            <input type="number" name="edad" id="edad" min="18" max="70">
+        </div>
+
+        <div> <!-- Fecha con calendario -->
+            <label for="fecha">Fecha</label>
+            <input type="date" name="fecha" id="fecha">
+        </div>
+
+        <div> <!-- Elección de color -->
+            <label for="color">Color:</label>
+            <input type="color" name="color" id="color">
+        </div>
+        
+        <fieldset> <!-- Checkbox -->
+            <legend>Género</legend>
+            <input type="radio" name="genero" id="masculino" value="M">
+            <label for="masculino">Masculino</label>
+
+            <input type="radio" name="genero" id="femenino" value="F">
+            <label for="femenino">Femenino</label></label>
+        </fieldset>
+
+    </form>
+</body>
+
+</html>
